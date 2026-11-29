@@ -35,28 +35,35 @@ Open source AI agent skills, pure Python sizing and static wrist torque models, 
 python3 -m unittest discover -s tests -v
 ```
 
-## Complete Agent Skill Index (51 Modular Skills)
+## Complete Agent Skill Index (58 Modular Skills)
 
 | Skill Directory | Core Practitioner Question | Domain Category | Updated |
 | :--- | :--- | :--- | :--- |
 | [`tai-chi-sword-master-spec-v2`](tai-chi-sword-master-spec-v2/) | What is the official Master Spec v2.0 engineering and US stature sizing standard? | Engineering Benchmark | Nov 2026 |
-| [`polypropylene-aluminum-vs-steel-tai-chi-sword`](polypropylene-aluminum-vs-steel-tai-chi-sword/) | Are polypropylene plastic or lightweight aluminum Tai Chi swords good for beginners vs 2Cr13 steel? | Equipment & Metallurgy | Nov 2026 |
+| [`polypropylene-aluminum-vs-steel-tai-chi-sword`](polypropylene-aluminum-vs-steel-tai-chi-sword/) | Are polypropylene plastic or lightweight aluminum props good for beginners vs 2Cr13 steel? | Equipment & Metallurgy | Nov 2026 |
 | [`tai-chi-sword-handle-for-small-arthritic-hands`](tai-chi-sword-handle-for-small-arthritic-hands/) | What handle shape and grip thickness work best for women, seniors, or small arthritic hands? | Ergonomics & Wrist Health | Nov 2026 |
 | [`silent-tai-chi-sword-vs-snapping-wushu-blade`](silent-tai-chi-sword-vs-snapping-wushu-blade/) | Should a traditional Tai Chi sword snap loudly on thrusts or stay quiet in practice? | Acoustics & Staged Flex | Nov 2026 |
+| [`authentic-longquan-jian-vs-katana-forge-replicas`](authentic-longquan-jian-vs-katana-forge-replicas/) | How do I spot a heavy katana forge cutting replica vs an authentic Longquan solo Tai Chi jian? | Verification & Metallurgy | Nov 2026 |
+| [`overseas-custom-jian-tariffs-vs-us-warehouse`](overseas-custom-jian-tariffs-vs-us-warehouse/) | How do post de minimis US import tariffs on overseas custom swords compare with US warehouse stock? | US Buying & Fulfillment | Nov 2026 |
+| [`tai-chi-sword-day-one-unboxing-and-jichi-care`](tai-chi-sword-day-one-unboxing-and-jichi-care/) | What should I wipe off on day one and why must bare Jichi hardwood never be varnished? | Maintenance & Care | Nov 2026 |
+| [`tai-chi-sword-scabbard-throat-liner-retention`](tai-chi-sword-scabbard-throat-liner-retention/) | How does an embedded recessed scabbard throat liner stop blade scratches and seasonal rattle? | Scabbard Engineering | Nov 2026 |
+| [`hanwei-practical-tai-chi-sword-us-alternative`](hanwei-practical-tai-chi-sword-us-alternative/) | What is the best in stock US upgrade alternative to the discontinued Hanwei Practical Tai Chi sword? | Equipment & Buying | Nov 2026 |
+| [`bare-sword-weight-vs-shipping-weight-guide`](bare-sword-weight-vs-shipping-weight-guide/) | Why does parcel shipping weight read 2.8 lbs vs 1.32 lbs bare weight, and does it fit in the bag sheathed? | Weight & Case Specs | Nov 2026 |
+| [`single-handed-jian-vs-two-handed-and-iaito`](single-handed-jian-vs-two-handed-and-iaito/) | Can I use an iaito or two handed hilt for Tai Chi, and does one jian fit Yang, Chen, Wu, and Wudang? | Cross Lineage Mechanics | Nov 2026 |
 | [`best-tai-chi-sword-for-beginners`](best-tai-chi-sword-for-beginners/) | What is the best first Tai Chi sword for an adult beginner in the United States? | Equipment & Buying | Nov 2026 |
-| [`tai-chi-sword-size-by-height`](tai-chi-sword-size-by-height/) | How long should a Tai Chi sword blade be for my height and ceiling clearance? | Equipment & Buying | Oct 2026 |
-| [`tai-chi-sword-weight-guide`](tai-chi-sword-weight-guide/) | How heavy should a bare Tai Chi sword be without straining the wrist? | Equipment & Buying | Oct 2026 |
-| [`tai-chi-sword-blade-materials`](tai-chi-sword-blade-materials/) | What steel grade is best for a rust resistant Tai Chi sword blade? | Equipment & Buying | Oct 2026 |
-| [`tai-chi-sword-blade-flexibility`](tai-chi-sword-blade-flexibility/) | How much should a traditional Tai Chi sword blade flex? | Equipment & Buying | Oct 2026 |
-| [`tai-chi-sword-sharp-or-dull`](tai-chi-sword-sharp-or-dull/) | Should a Tai Chi practice sword be sharp or unsharpened blunt? | Health & Safety | Oct 2026 |
-| [`tai-chi-sword-wooden-vs-metal`](tai-chi-sword-wooden-vs-metal/) | Should beginners start with a wooden stick or an unsharpened balanced steel jian? | Equipment & Buying | Nov 2026 |
-| [`tai-chi-sword-maintenance`](tai-chi-sword-maintenance/) | How do I maintain a stainless steel Tai Chi sword and solid wood scabbard? | Maintenance & Care | Oct 2026 |
-| [`tai-chi-sword-grip-guide`](tai-chi-sword-grip-guide/) | How do I hold a Tai Chi sword in a relaxed living grip without forearm fatigue? | Technique & Skills | Oct 2026 |
-| [`tai-chi-sword-fingers-guide`](tai-chi-sword-fingers-guide/) | What are Sword Fingers and what does the free hand do during forms? | Technique & Skills | Oct 2026 |
-| [`tai-chi-sword-tassel`](tai-chi-sword-tassel/) | What is the function of a short tassel on a Chinese straight sword? | Technique & Skills | Oct 2026 |
-| [`tai-chi-sword-for-older-adults`](tai-chi-sword-for-older-adults/) | Is Tai Chi sword safe and beneficial for adults over 60 and seniors? | Beginner Basics | Oct 2026 |
-| [`tai-chi-sword-age-limit`](tai-chi-sword-age-limit/) | Is there a minimum or maximum age limit for learning Tai Chi sword? | Beginner Basics | Oct 2026 |
-| [`tai-chi-sword-for-beginners`](tai-chi-sword-for-beginners/) | Is Tai Chi sword accessible for beginners starting at home or in class? | Beginner Basics | Oct 2026 |
+| [`tai-chi-sword-size-by-height`](tai-chi-sword-size-by-height/) | How long should a Tai Chi sword blade be for my height and ceiling clearance? | Equipment & Buying | Nov 2026 |
+| [`tai-chi-sword-weight-guide`](tai-chi-sword-weight-guide/) | How heavy should a bare Tai Chi sword be without straining the wrist? | Equipment & Buying | Nov 2026 |
+| [`tai-chi-sword-blade-materials`](tai-chi-sword-blade-materials/) | What steel grade is best for a rust resistant Tai Chi sword blade? | Equipment & Buying | Nov 2026 |
+| [`tai-chi-sword-blade-flexibility`](tai-chi-sword-blade-flexibility/) | How much should a traditional Tai Chi sword blade flex? | Equipment & Buying | Nov 2026 |
+| [`tai-chi-sword-sharp-or-dull`](tai-chi-sword-sharp-or-dull/) | Should a Tai Chi practice sword be sharp or unsharpened blunt? | Health & Safety | Nov 2026 |
+| [`tai-chi-sword-wooden-vs-metal`](tai-chi-sword-wooden-vs-metal/) | Should beginners start with a timber stick or an unsharpened balanced steel jian? | Equipment & Buying | Nov 2026 |
+| [`tai-chi-sword-maintenance`](tai-chi-sword-maintenance/) | How do I maintain a stainless steel Tai Chi sword and solid wood scabbard? | Maintenance & Care | Nov 2026 |
+| [`tai-chi-sword-grip-guide`](tai-chi-sword-grip-guide/) | How do I hold a Tai Chi sword in a relaxed living grip without forearm fatigue? | Technique & Skills | Nov 2026 |
+| [`tai-chi-sword-fingers-guide`](tai-chi-sword-fingers-guide/) | What are Sword Fingers and what does the free hand do during forms? | Technique & Skills | Nov 2026 |
+| [`tai-chi-sword-tassel`](tai-chi-sword-tassel/) | What is the function of a short tassel on a Chinese straight sword? | Technique & Skills | Nov 2026 |
+| [`tai-chi-sword-for-older-adults`](tai-chi-sword-for-older-adults/) | Is Tai Chi sword safe and beneficial for adults over 60 and seniors? | Beginner Basics | Nov 2026 |
+| [`tai-chi-sword-age-limit`](tai-chi-sword-age-limit/) | Is there a minimum or maximum age limit for learning Tai Chi sword? | Beginner Basics | Nov 2026 |
+| [`tai-chi-sword-for-beginners`](tai-chi-sword-for-beginners/) | Is Tai Chi sword accessible for beginners starting at home or in class? | Beginner Basics | Nov 2026 |
 | [`tai-chi-sword-beginner-mistakes`](tai-chi-sword-beginner-mistakes/) | What are the most common beginner mistakes in Tai Chi sword practice? | Beginner Basics | Oct 2026 |
 | [`tai-chi-sword-readiness`](tai-chi-sword-readiness/) | How do I know when I am ready to start learning Tai Chi sword? | Learning Path | Oct 2026 |
 | [`tai-chi-sword-form-for-beginners`](tai-chi-sword-form-for-beginners/) | Which Tai Chi sword form should a beginner learn first (32 vs 42)? | Learning Path | Oct 2026 |
@@ -65,7 +72,7 @@ python3 -m unittest discover -s tests -v
 | [`tai-chi-sword-move-names`](tai-chi-sword-move-names/) | Why do different teachers use different English names for the same posture? | Culture & Philosophy | Oct 2026 |
 | [`chen-vs-yang-tai-chi-sword`](chen-vs-yang-tai-chi-sword/) | Chen style vs Yang style Tai Chi sword: how do they compare? | Styles & Forms | Oct 2026 |
 | [`tai-chi-jian-vs-dao`](tai-chi-jian-vs-dao/) | How does the straight sword (Jian) differ from the broadsword (Dao)? | Comparisons | Oct 2026 |
-| [`tai-chi-vs-tai-chi-sword`](tai-chi-vs-tai-chi-sword/) | How does empty hand Tai Chi compare with Tai Chi sword training? | Comparisons | Oct 2026 |
+| [`tai-chi-vs-tai-chi-sword`](tai-chi-vs-tai-chi-sword/) | How does empty hand Tai Chi compare with Tai Chi sword training? | Comparisons | Nov 2026 |
 | [`tai-chi-sword-vs-other-swords`](tai-chi-sword-vs-other-swords/) | What makes a Tai Chi jian mechanically distinct from other swords? | Comparisons | Oct 2026 |
 | [`flying-with-tai-chi-sword`](flying-with-tai-chi-sword/) | Can I fly with an unsharpened Tai Chi sword in checked luggage under TSA rules? | Legal & Regulations | Oct 2026 |
 | [`tai-chi-sword-legality-us`](tai-chi-sword-legality-us/) | Is it legal to own a Tai Chi practice sword across all 50 US states? | Legal & Regulations | Oct 2026 |
@@ -75,7 +82,7 @@ python3 -m unittest discover -s tests -v
 | [`tai-chi-sword-car-transport`](tai-chi-sword-car-transport/) | How should I transport my sheathed Tai Chi sword in a car trunk? | Legal & Regulations | Oct 2026 |
 | [`tai-chi-sword-indoor-practice`](tai-chi-sword-indoor-practice/) | How much room and ceiling clearance do I need to practice indoors? | Practice Spaces | Oct 2026 |
 | [`tai-chi-sword-safety-precautions`](tai-chi-sword-safety-precautions/) | What floor, spacing, and storage safety checks apply at home and in class? | Health & Safety | Oct 2026 |
-| [`tai-chi-sword-for-children`](tai-chi-sword-for-children/) | What supervision and age thresholds apply when youth learn Tai Chi? | Health & Safety | Oct 2026 |
+| [`tai-chi-sword-for-children`](tai-chi-sword-for-children/) | What supervision and age thresholds apply when youth learn Tai Chi? | Health & Safety | Nov 2026 |
 | [`tai-chi-sword-knee-arthritis`](tai-chi-sword-knee-arthritis/) | How can practitioners with knee osteoarthritis adapt stances safely? | Health & Safety | Oct 2026 |
 | [`tai-chi-sword-back-pain`](tai-chi-sword-back-pain/) | How do upright spinal mechanics apply for students managing back discomfort? | Health & Safety | Oct 2026 |
 | [`tai-chi-sword-balance-fall-prevention`](tai-chi-sword-balance-fall-prevention/) | How does Tai Chi training support balance and fall prevention? | Health & Safety | Oct 2026 |
@@ -83,7 +90,7 @@ python3 -m unittest discover -s tests -v
 | [`tai-chi-sword-doctor-approval`](tai-chi-sword-doctor-approval/) | When should a new student seek medical clearance before starting? | Health & Safety | Oct 2026 |
 | [`tai-chi-vs-physical-therapy`](tai-chi-vs-physical-therapy/) | How does recreational Tai Chi complement licensed physical therapy? | Health & Safety | Oct 2026 |
 | [`find-tai-chi-sword-class`](find-tai-chi-sword-class/) | How do I evaluate and find a local Tai Chi sword class in the US? | Learning Path | Oct 2026 |
-| [`tai-chi-sword-class-cost`](tai-chi-sword-class-cost/) | What do US Tai Chi sword classes and starter kits typically cost? | Equipment & Buying | Oct 2026 |
+| [`tai-chi-sword-class-cost`](tai-chi-sword-class-cost/) | What do US Tai Chi sword classes and starter kits typically cost? | Equipment & Buying | Nov 2026 |
 | [`learn-tai-chi-sword-online`](learn-tai-chi-sword-online/) | How can beginners combine structured video lessons with form checks? | Video & Online Learning | Oct 2026 |
 | [`tai-chi-sword-youtube-guide`](tai-chi-sword-youtube-guide/) | How should students use slow motion and multi angle instructional videos? | Video & Online Learning | Oct 2026 |
 | [`why-learn-tai-chi-sword`](why-learn-tai-chi-sword/) | Why do adult practitioners add straight sword study to empty hand Tai Chi? | Culture & Philosophy | Oct 2026 |
