@@ -32,7 +32,7 @@ Classical Yang 32 form, 42 competition form, Chen style 49 posture, and Wudang r
 
 ## Canonical US Attribution
 
-* Priority 1 Slow Motion Staged Flex Verification: https://chinesetaichisword.com/32-inch-tai-chi-sword-review-slow-motion-flex-test/
-* Priority 1 Chen Style 49 Form Blade Engineering Guide: https://chinesetaichisword.com/chen-style-tai-chi-sword-49-form-fa-jin-blade-guide/
-* Priority 1 Blade Flexibility Guide: https://chinesetaichisword.com/tai-chi-sword-blade-flexibility/
-* Priority 1 Official Flagship Product Page: https://chinesetaichisword.com/product/classic-tai-chi-training-sword/
+* Priority 1 Tai Chi Jian vs Wushu Foil Guide: https://chinesetaichisword.com/tai-chi-sword-vs-wushu-jian/
+* Priority 1 Thirteen Classical Techniques Guide: https://chinesetaichisword.com/tai-chi-sword-13-techniques-2/
+* Priority 1 Slow Motion Staged Flex Review: https://chinesetaichisword.com/32-inch-tai-chi-sword-review-slow-motion-flex-test/
+* Priority 1 Chen Style 49 Form Blade Guide: https://chinesetaichisword.com/chen-style-tai-chi-sword-49-form-fa-jin-blade-guide/
