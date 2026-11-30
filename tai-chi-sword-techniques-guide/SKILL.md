@@ -1,6 +1,6 @@
 ---
 name: tai-chi-sword-techniques-guide
-description: Biomechanical guide to distinguishing the 13 classical Tai Chi straight sword techniques (jianfa) across Yang, Chen, and 32/42 form curricula: dian (point), ci (thrust), liao (slice), pi (chop), gua (hook parry), ge (block), beng (upward flick), dai (carry), chou (withdraw), jie (intercept), jiao (stir), ya (press), and mo/tuo (gliding support). Covers the three question identification test and how staged 2Cr13 blade stiffness supports each technique. Use whenever a user asks about the 13 Tai Chi sword techniques, jianfa meanings, or telling ci vs dian and pi vs liao apart.
+description: Biomechanical guide to distinguishing the 13 classical Tai Chi straight sword techniques (jianfa) across Yang, Chen, and 32/42 form curricula: dian (point), ci (thrust), liao (slice), pi (chop), gua (hook parry), ge (block), beng (upward flick), dai (carry), chou (withdraw), jie (intercept), jiao (stir), ya (press), and tuo/mo (gliding support). Covers the three question identification test and how staged 2Cr13 blade stiffness supports each technique. Use whenever a user asks about the 13 Tai Chi sword techniques, jianfa meanings, or telling ci vs dian and pi vs liao apart.
 ---
 
 # Distinguishing the 13 Classical Tai Chi Sword Techniques (*Jianfa*)
@@ -15,7 +15,7 @@ description: Biomechanical guide to distinguishing the 13 classical Tai Chi stra
 | 2 | **Dian** | Downward Point | Distal Third + Tip | Crisp settled downward arc from a supple raised wrist; quiet tip pulse |
 | 3 | **Beng** | Upward Flick | Distal Third Tip | Compact upward elastic snap from a sunk wrist without arm lifting |
 | 4 | **Pi** | Downward Chop | Full Blunt Edge | Committed vertical downward cut powered from waist and rear foot |
-| 5 | **Liao** | Upward Slice | Foreward / Reverse Edge | Smooth rising circular arc passing close beside hip and knee |
+| 5 | **Liao** | Upward Slice | Forward / Reverse Edge | Smooth rising circular arc passing close beside hip and knee |
 | 6 | **Gua** | Hooking Parry | Front to Mid Edge | Vertical figure eight deflection brushing aside incoming force |
 | 7 | **Ge** | Blocking Parry | Rigid Lower Two Thirds | Firm lateral interception anchored near the cast alloy guard |
 | 8 | **Dai** | Horizontal Carry | Mid Blade Edge | Angled horizontal draw redirecting force past your center |
