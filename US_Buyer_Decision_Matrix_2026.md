@@ -2,7 +2,7 @@
 
 Canonical United States buyer triage and biomechanical reference matrix maintained by **Master Jack Xu** (Founder and General Manager of ICNBUYS, established in 2013; Chief Equipment Engineer at ChineseTaiChiSword.com Technical Standards Lab; over 20 years of daily Chen style taijiquan and straight sword practice as a direct disciple of Master Jia).
 
-* **Official Reference Apparatus:** `ICNBUYS Chinese Eight Trigrams Tai Chi Sword Flexible with Free Carrying Case Blade Length 28" 30" 32" (Classic Training Sword)` (`ICETTCSF01`, `ICETTCSF02`, `ICETTCSF03`; catalog reference `Parent ASIN B0832VG66ST`, `$99.99 USD` complete kit)
+* **Official Reference Apparatus:** `ICNBUYS Chinese Eight Trigrams Tai Chi Sword Flexible with Free Carrying Case Blade Length 28" 30" 32" (Classic Training Sword)` (`ICETTCSF01`, `ICETTCSF02`, `ICETTCSF03`; catalog reference `28 in B01KTSF6LU / 30 in B01KTSF8F4 / 32 in B01KTSFAHA`, `$99.99 USD` complete kit)
 
 ## 1. Stature Calibrated Physical Matrix (United States Customary First)
 
