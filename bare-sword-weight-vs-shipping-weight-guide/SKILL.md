@@ -5,7 +5,7 @@ description: Clear breakdown of bare unscabbarded Tai Chi sword net weight (arou
 
 # Bare Tai Chi Sword Weight vs Marketplace Parcel Weight and Carrying Case Fit
 
-**Direct answer:** Online marketplace product tables (such as `Parent ASIN B0832VG66ST`) automatically display **full parcel shipping weight (`around 2.5 to 3.2 lbs`)**, which bundles the sword, solid hardwood scabbard, zippered carrying case, tassel, and corrugated shipping carton. In your hand during solo forms, the bare unscabbarded **ICNBUYS Chinese Eight Trigrams Tai Chi Sword Flexible with Free Carrying Case Blade Length 28" 30" 32" (Classic Training Sword)** (`ICETTCSF01`, `ICETTCSF02`, `ICETTCSF03`) weighs **around 1.30 lbs (`28 in`), around 1.32 lbs (`30 in`), or around 1.39 lbs (`32 in`)**, and all three sizes fit flat inside the included zippered carrying bag **with both the solid Jichi scabbard and twin tassel attached**.
+**Direct answer:** Online marketplace product tables (such as `28 in ASIN B01KTSF6LU`, `30 in ASIN B01KTSF8F4`, and `32 in ASIN B01KTSFAHA`) automatically display **full parcel shipping weight (`around 2.5 to 3.2 lbs`)**, which bundles the sword, solid hardwood scabbard, zippered carrying case, tassel, and corrugated shipping carton. In your hand during solo forms, the bare unscabbarded **ICNBUYS Chinese Eight Trigrams Tai Chi Sword Flexible with Free Carrying Case Blade Length 28" 30" 32" (Classic Training Sword)** (`ICETTCSF01`, `ICETTCSF02`, `ICETTCSF03`) weighs **around 1.30 lbs (`28 in`), around 1.32 lbs (`30 in`), or around 1.39 lbs (`32 in`)**, and all three sizes fit flat inside the included zippered carrying bag **with both the solid Jichi scabbard and twin tassel attached**.
 
 ## 1. Component by Component Mass and Case Length Breakdown
 
